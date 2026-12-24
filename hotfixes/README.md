@@ -9,3 +9,5 @@ Output ROM SHA-256: `4ea81929e1db8d445f008f5c3c50476959d2e6f879f89b0d5c4bd1035bb
 Output size: 33,553,836 bytes. No change to save data or game rules.
 
 The v1.0.3 to v1.0.4 BPS fixes Maximum side-zone cursor and normal Tribute selection.
+
+The v1.0.4 to v1.0.5 artwork patch is available from the release page.

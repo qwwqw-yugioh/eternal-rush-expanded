@@ -11,15 +11,15 @@ An expansion of [Eternal Rush](https://github.com/pcorbel/eternal-rush-release) 
 - 32 saved deck slots, card search and an expanded collection.
 - New opponents, character art, duel themes and Maximum Summon visuals.
 - The full campaign, including the ending and postgame.
-- 75 selectable products in Get Cards once unlocked, including 24 added side products. Original full-card artwork restored.
+- 75 selectable products in Get Cards once unlocked, including 24 added side products. Full-card source images for all 3,299 cards, stored as 64-color indexed renders.
 
 Expanded fits within 32 MiB and has been tested on mGBA. It does not require a modified emulator.
 
 ## Download and play
 
-[Download Expanded v1.0.4 (one-stop BPS)](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.4/Eternal-Rush-Expanded-v1.0.4.bps) and apply it directly to the original **USA** ROM of Yu-Gi-Oh! The Eternal Duelist Soul using a BPS patcher, such as [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). No other patch is required.
+[Download Expanded v1.0.5 (one-stop BPS)](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.5/Eternal-Rush-Expanded-v1.0.5.bps) and apply it directly to the original **USA** ROM of Yu-Gi-Oh! The Eternal Duelist Soul using a BPS patcher, such as [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). No other patch is required.
 
-Alternatively, download the `apply.py` installer from the [v1.0.4 release](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/tag/expanded-v1.0.4), place it next to the BPS and run:
+Alternatively, download the `apply.py` installer from the [v1.0.5 release](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/tag/expanded-v1.0.5), place it next to the BPS and run:
 
 ```sh
 python apply.py "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).gba" "Eternal-Rush-Expanded.gba"
@@ -27,17 +27,21 @@ python apply.py "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).gba" "Eternal-Rush-E
 
 Open the patched ROM in mGBA. Back up your existing save before experimenting.
 
+### Already playing Expanded v1.0.4?
+
+[Download the incremental v1.0.5 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.5/Expanded-v1.0.4-to-v1.0.5.bps) and apply it to your already-patched Expanded v1.0.4 ROM. This replaces generated card faces with full source renders for all 3,299 cards. Back up your save first.
+
 ### Already playing Expanded v1.0.3?
 
-[Download the incremental v1.0.4 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.4/Expanded-v1.0.3-to-v1.0.4.bps) and apply it to your already-patched Expanded v1.0.3 ROM. This fixes selecting, viewing, activating and Tributing monsters in the outer zones while a Maximum is present. Your save remains compatible.
+[Download the incremental v1.0.4 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.4/Expanded-v1.0.3-to-v1.0.4.bps) and apply it to your already-patched Expanded v1.0.3 ROM. This fixes selecting, viewing, activating and Tributing monsters in the outer zones while a Maximum is present. Your save remains compatible. Then apply the v1.0.5 patch above.
 
 ### Already playing Expanded v1.0.2?
 
-[Download the incremental v1.0.3 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.3/Expanded-v1.0.2-to-v1.0.3.bps) and apply it to your already-patched Expanded v1.0.2 ROM. The update fixes summon and attack artwork, newer card frames, command-menu artwork clipping, Legend limits, the Ritual filter, and OuTerverSe Jumble Recovery. Then apply the v1.0.4 patch above.
+[Download the incremental v1.0.3 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.3/Expanded-v1.0.2-to-v1.0.3.bps) and apply it to your already-patched Expanded v1.0.2 ROM. The update fixes summon and attack artwork, newer card frames, command-menu artwork clipping, Legend limits, the Ritual filter, and OuTerverSe Jumble Recovery. Then apply the v1.0.4 and v1.0.5 patches above.
 
 ### Already playing Expanded v1.0.1?
 
-[Download the incremental v1.0.2 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.2/Expanded-v1.0.1-to-v1.0.2.bps) and apply it **to the already-patched Expanded v1.0.1 ROM**, not the clean USA ROM. Then apply the v1.0.3 and v1.0.4 incremental patches above. Back up your save first.
+[Download the incremental v1.0.2 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.2/Expanded-v1.0.1-to-v1.0.2.bps) and apply it **to the already-patched Expanded v1.0.1 ROM**, not the clean USA ROM. Then apply the v1.0.3, v1.0.4 and v1.0.5 incremental patches above. Back up your save first.
 
 The v1.0.2 update restores the missing full-card artwork with shared frames, adds 24 side products to Get Cards with their printed lists and artwork, and fixes the misplaced cards in older product pools.
 
@@ -45,7 +49,7 @@ The v1.0.2 update restores the missing full-card artwork with shared frames, add
 
 ### Already playing Expanded v1.0?
 
-First apply the [v1.0 to v1.0.1 hotfix](https://raw.githubusercontent.com/qwwqw-yugioh/eternal-rush-expanded/main/hotfixes/Expanded-v1.0-card-frame-hotfix.bps), then the v1.0.1 to v1.0.2 and v1.0.2 to v1.0.3 and v1.0.3 to v1.0.4 incremental patches above. Alternatively patch a clean USA ROM with the one-stop patch.
+First apply the [v1.0 to v1.0.1 hotfix](https://raw.githubusercontent.com/qwwqw-yugioh/eternal-rush-expanded/main/hotfixes/Expanded-v1.0-card-frame-hotfix.bps), then the v1.0.1 to v1.0.2 and v1.0.2 to v1.0.3 and v1.0.3 to v1.0.4 and v1.0.4 to v1.0.5 incremental patches above. Alternatively patch a clean USA ROM with the one-stop patch.
 
 ### Optional all-cards starter save
 
@@ -56,6 +60,9 @@ First apply the [v1.0 to v1.0.1 hotfix](https://raw.githubusercontent.com/qwwqw-
 | File | SHA-256 |
 | --- | --- |
 | Clean USA ROM | `1085ec7471106d1507ca205c29d424ceb46159fa6392ec4fa2c41c6072ae3a98` |
+| v1.0.5 one-stop BPS | `d43f2dc4d9101799bcf15cc5394cb20682f3ddb20f00c65c3eb999deb67b13a1` |
+| v1.0.4 to v1.0.5 BPS | `dcc776a36e44262adb35c09aadb01dc8a4d79962189d437b2cac984869477149` |
+| Patched v1.0.5 ROM | `290df77134b1062d76881115188d195d7912b9c68d4afe47644868580b3f860e` |
 | v1.0.4 one-stop BPS | `6e2a22a8efde4b035d1836388495e995ed6f5d8aa2c010048319184a9e07eb46` |
 | v1.0.3 to v1.0.4 BPS | `8ef789713ea81fc1fe48048268391bb4b495dd4ba2acf4f91375bc9c049fda00` |
 | Patched v1.0.4 ROM | `22fef2a54c5354d1c9edf54cce10680420e67a65bbb9586fb3e76fbacff150cf` |
@@ -72,6 +79,7 @@ A separate Definitive Edition is in development, with anime and manga-exclusive 
 
 - Original Eternal Rush: pcorbel.
 - eds-decomp, Project Ignis / EDOPro and Yuggidrasil, as credited by the upstream project.
+- Full-card source images: upstream Eternal Rush, [Rush-HD-Pictures](https://github.com/Yoshi80/Rush-HD-Pictures) and [Yugipedia](https://yugipedia.com/).
 - Expanded development by the independent project team.
 
 Yu-Gi-Oh! and Rush Duel belong to their respective rights holders. This is a free, unofficial fan project, not affiliated with Konami or the original ROM hack's author. No original game ROM is distributed.

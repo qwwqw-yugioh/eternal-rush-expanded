@@ -1,5 +1,12 @@
 # Changelog
 
+## Expanded v1.0.5
+
+- Restored full-card source images for all 3,299 cards.
+- Replaced generated card faces with indexed 64-color full renders.
+- Derived ordinary artwork previews from the same images, retaining the 32 MiB ROM limit.
+- Retained all v1.0.4 Maximum fixes and save compatibility.
+
 ## Expanded v1.0.4
 
 - Fixed cursor movement and card commands for monsters in the outside zones while a Maximum is active.
