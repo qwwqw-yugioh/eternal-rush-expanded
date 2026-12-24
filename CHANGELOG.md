@@ -1,5 +1,11 @@
 # Changelog
 
+## Expanded v1.0 card-detail hotfix (optional)
+
+- Reconstructed the missing card-detail frame labels, including name, card type, monster stats, and a rules excerpt for Spell/Trap cards.
+- Existing full-card scans, artworks, and readable card effects remain unchanged.
+- Applies to the existing Expanded v1.0 ROM; 32 MiB compatible.
+
 ## Expanded
 
 - 3,299 cards, including a preview of the revealed KP28 cards.

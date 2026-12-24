@@ -26,6 +26,12 @@ python apply.py "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).gba" "Eternal-Rush-E
 
 Open the patched ROM in mGBA. Start a new game or back up your existing save before experimenting.
 
+### Optional card-detail hotfix (Expanded v1.0)
+
+[Download the card-detail hotfix](https://raw.githubusercontent.com/qwwqw-yugioh/eternal-rush-expanded/main/hotfixes/Expanded-v1.0-card-frame-hotfix.bps) and apply it **to the already-patched Expanded v1.0 ROM**, not the clean USA ROM. Back up your save first. The update fills the empty card frames for cards that use the artwork-only fallback, adding names, card information and enhanced details while preserving original full-card scans where available. It remains within 32 MiB and makes no changes to saves or duel rules.
+
+[Example updated card](screenshots/10-card-frame-hotfix.png)
+
 ### ROM checksums
 
 | File | SHA-256 |
