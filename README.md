@@ -32,6 +32,10 @@ Open the patched ROM in mGBA. Start a new game or back up your existing save bef
 
 [Example updated card](screenshots/10-card-frame-hotfix.png)
 
+### Optional all-cards starter save
+
+[Download the all-cards starter save](https://raw.githubusercontent.com/qwwqw-yugioh/eternal-rush-expanded/main/extras/Eternal-Rush-Expanded-All-Cards.sav). Start the normal campaign from the beginning with three copies of every deckable card, including those in the starter deck. Rename the save to match your ROM's base filename and place it in the emulator's save location. Back up your existing save first; this is a separate new save, not an update to your current progress.
+
 ### ROM checksums
 
 | File | SHA-256 |
