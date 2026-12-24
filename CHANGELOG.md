@@ -1,5 +1,19 @@
 # Changelog
 
+## Expanded v1.0.3
+
+- Restored full-card artwork during monster summons and attacks.
+- Updated newer card frames and square artwork windows.
+- Fixed previous-card artwork bleeding into the command-menu preview.
+- Fixed Legend limits for added cards and saved deck loading.
+- Fixed the Ritual Monster filter.
+- Corrected OuTerverSe Jumble Recovery's selection of milled cards.
+
+## Expanded v1.0.2
+
+- Restored missing full-card artwork with shared frames.
+- Added 24 side products to Get Cards and corrected misplaced card pools.
+
 ## Expanded v1.0 card-detail hotfix (optional)
 
 - Reconstructed the missing card-detail frame labels, including name, card type, monster stats, and a rules excerpt for Spell/Trap cards.

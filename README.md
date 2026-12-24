@@ -17,9 +17,9 @@ Expanded fits within 32 MiB and has been tested on mGBA. It does not require a m
 
 ## Download and play
 
-[Download Expanded v1.0.2 (one-stop BPS)](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.2/Eternal-Rush-Expanded-v1.0.2.bps) and apply it directly to the original **USA** ROM of Yu-Gi-Oh! The Eternal Duelist Soul using a BPS patcher, such as [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). No other patch is required.
+[Download Expanded v1.0.3 (one-stop BPS)](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.3/Eternal-Rush-Expanded-v1.0.3.bps) and apply it directly to the original **USA** ROM of Yu-Gi-Oh! The Eternal Duelist Soul using a BPS patcher, such as [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). No other patch is required.
 
-Alternatively, download the `apply.py` installer from the [v1.0.2 release](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/tag/expanded-v1.0.2), place it next to the BPS and run:
+Alternatively, download the `apply.py` installer from the [v1.0.3 release](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/tag/expanded-v1.0.3), place it next to the BPS and run:
 
 ```sh
 python apply.py "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).gba" "Eternal-Rush-Expanded.gba"
@@ -27,17 +27,21 @@ python apply.py "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).gba" "Eternal-Rush-E
 
 Open the patched ROM in mGBA. Back up your existing save before experimenting.
 
+### Already playing Expanded v1.0.2?
+
+[Download the incremental v1.0.3 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.3/Expanded-v1.0.2-to-v1.0.3.bps) and apply it to your already-patched Expanded v1.0.2 ROM. The update fixes summon and attack artwork, newer card frames, command-menu artwork clipping, Legend limits, the Ritual filter, and OuTerverSe Jumble Recovery.
+
 ### Already playing Expanded v1.0.1?
 
-[Download the incremental v1.0.2 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.2/Expanded-v1.0.1-to-v1.0.2.bps) and apply it **to the already-patched Expanded v1.0.1 ROM**, not the clean USA ROM. Back up your save first.
+[Download the incremental v1.0.2 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.2/Expanded-v1.0.1-to-v1.0.2.bps) and apply it **to the already-patched Expanded v1.0.1 ROM**, not the clean USA ROM. Then apply the v1.0.3 incremental patch above. Back up your save first.
 
-This update restores the missing full-card artwork with shared frames, adds 24 side products to Get Cards with their printed lists and artwork, and fixes the misplaced cards in older product pools.
+The v1.0.2 update restores the missing full-card artwork with shared frames, adds 24 side products to Get Cards with their printed lists and artwork, and fixes the misplaced cards in older product pools.
 
 [Restored artwork](screenshots/11-restored-artwork.png) · [Example side product](screenshots/12-side-pack.png)
 
 ### Already playing Expanded v1.0?
 
-First apply the [v1.0 to v1.0.1 hotfix](https://raw.githubusercontent.com/qwwqw-yugioh/eternal-rush-expanded/main/hotfixes/Expanded-v1.0-card-frame-hotfix.bps), then the v1.0.1 to v1.0.2 incremental patch above. Alternatively patch a clean USA ROM with the one-stop patch.
+First apply the [v1.0 to v1.0.1 hotfix](https://raw.githubusercontent.com/qwwqw-yugioh/eternal-rush-expanded/main/hotfixes/Expanded-v1.0-card-frame-hotfix.bps), then the v1.0.1 to v1.0.2 and v1.0.2 to v1.0.3 incremental patches above. Alternatively patch a clean USA ROM with the one-stop patch.
 
 ### Optional all-cards starter save
 
@@ -48,9 +52,10 @@ First apply the [v1.0 to v1.0.1 hotfix](https://raw.githubusercontent.com/qwwqw-
 | File | SHA-256 |
 | --- | --- |
 | Clean USA ROM | `1085ec7471106d1507ca205c29d424ceb46159fa6392ec4fa2c41c6072ae3a98` |
-| v1.0.2 one-stop BPS | `556b6bb7767049706fa97f2b420052851c1811f11cc1d812621f6583261491ef` |
+| v1.0.3 one-stop BPS | `ff8fbdf88de2c9e9c26bc769b16fdeceb2d1df80b5cccfb365478805b8446ef3` |
+| v1.0.2 to v1.0.3 BPS | `0edcbdac870248dffe10b81ce6f5841d7f2bff6a1126d469fb7ccea63b00e9c4` |
 | v1.0.1 to v1.0.2 BPS | `1134704e6321f1beb7db1104d08f83ef5db7c87d28d9e48964937cf1a5ece92f` |
-| Patched v1.0.2 ROM | `5c6eeb293c026b730ee3b6c2fc86ef6b722588388960c7e5388cfe2277c14afd` |
+| Patched v1.0.3 ROM | `4285dc14de21a46969b85fb672713ba220ba962b7f076c28f790d15dcbe63f7e` |
 
 ## What's next?
 
