@@ -3,8 +3,8 @@
 from pathlib import Path
 import argparse,hashlib,struct,zlib
 BASE='1085ec7471106d1507ca205c29d424ceb46159fa6392ec4fa2c41c6072ae3a98'
-PATCH='ff8fbdf88de2c9e9c26bc769b16fdeceb2d1df80b5cccfb365478805b8446ef3'
-FINAL='4285dc14de21a46969b85fb672713ba220ba962b7f076c28f790d15dcbe63f7e'
+PATCH='6e2a22a8efde4b035d1836388495e995ed6f5d8aa2c010048319184a9e07eb46'
+FINAL='22fef2a54c5354d1c9edf54cce10680420e67a65bbb9586fb3e76fbacff150cf'
 def sha(data):return hashlib.sha256(data).hexdigest()
 def crc(data):return zlib.crc32(data)&0xffffffff
 def require(ok,message):
@@ -44,7 +44,7 @@ def main():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('input',type=Path);ap.add_argument('output',type=Path);args=ap.parse_args()
  require(args.input.resolve()!=args.output.resolve() and not args.output.exists(),'Choose a new output file; not overwriting any ROM')
  source=args.input.read_bytes();require(sha(source)==BASE,'Wrong source ROM; use the original USA revision')
- patch=Path(__file__).with_name('Eternal-Rush-Expanded-v1.0.3.bps').read_bytes();require(sha(patch)==PATCH,'Expansion BPS SHA-256 mismatch')
+ patch=Path(__file__).with_name('Eternal-Rush-Expanded-v1.0.4.bps').read_bytes();require(sha(patch)==PATCH,'Expansion BPS SHA-256 mismatch')
  result=apply(source,patch);require(sha(result)==FINAL and len(result)==33554172,'Final ROM hash or size mismatch')
  args.output.write_bytes(result);print(f'Verified {args.output}: {len(result):,} bytes\nSHA-256 {sha(result)}')
 if __name__=='__main__':main()

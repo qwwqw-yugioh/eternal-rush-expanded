@@ -1,5 +1,10 @@
 # Changelog
 
+## Expanded v1.0.4
+
+- Fixed cursor movement and card commands for monsters in the outside zones while a Maximum is active.
+- Fixed normal Tribute Summon selection of those monsters without removing the Maximum.
+
 ## Expanded v1.0.3
 
 - Restored full-card artwork during monster summons and attacks.
