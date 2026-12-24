@@ -1,0 +1,29 @@
+name: Publish Expanded v1.0.2
+on:
+  push:
+    branches: [release-v1.0.2]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - name: Assemble and verify both BPS files
+        run: |
+          cat release-artifacts/v1.0.2/part-* > Expanded-v1.0.1-to-v1.0.2.bps
+          echo '1134704e6321f1beb7db1104d08f83ef5db7c87d28d9e48964937cf1a5ece92f  Expanded-v1.0.1-to-v1.0.2.bps' | sha256sum -c
+          gh release download expanded-v1.0.1 --pattern Eternal-Rush-Expanded-v1.0.1.bps --dir "$RUNNER_TEMP"
+          python scripts/compose-v1.0.2.py "$RUNNER_TEMP/Eternal-Rush-Expanded-v1.0.1.bps" Expanded-v1.0.1-to-v1.0.2.bps Eternal-Rush-Expanded-v1.0.2.bps
+          echo '556b6bb7767049706fa97f2b420052851c1811f11cc1d812621f6583261491ef  Eternal-Rush-Expanded-v1.0.2.bps' | sha256sum -c
+          sha256sum Eternal-Rush-Expanded-v1.0.2.bps Expanded-v1.0.1-to-v1.0.2.bps apply.py > SHA256SUMS.txt
+      - name: Publish patch files
+        run: |
+          gh release create expanded-v1.0.2 Eternal-Rush-Expanded-v1.0.2.bps Expanded-v1.0.1-to-v1.0.2.bps apply.py SHA256SUMS.txt --title 'Eternal Rush Expanded v1.0.2' --notes-file release-artifacts/v1.0.2/release-notes.md --target "$GITHUB_SHA"
