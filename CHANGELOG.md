@@ -1,5 +1,10 @@
 # Changelog
 
+## Expanded v1.0.6
+
+- Fixed unselected side monsters becoming inaccessible after a Maximum and another monster are Tributed.
+- Fixed Maximum side-zone capacity and group tracking for the first native card object.
+
 ## Expanded v1.0.5
 
 - Restored full-card source images for all 3,299 cards.
