@@ -1,5 +1,11 @@
 # Changelog
 
+## Expanded v1.0.7
+
+- Corrected monster frame lookups and Spell/Trap subtype icons for higher card IDs, including Gamma the Eternal Magnet Warrior and Dark Fusion.
+- Corrected 22 deck product titles and their displayed set codes, including Dragias.
+- Retained save compatibility and the 32 MiB ROM limit.
+
 ## Expanded v1.0.6
 
 - Fixed unselected side monsters becoming inaccessible after a Maximum and another monster are Tributed.

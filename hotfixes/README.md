@@ -13,3 +13,5 @@ The v1.0.3 to v1.0.4 BPS fixes Maximum side-zone cursor and normal Tribute selec
 The v1.0.4 to v1.0.5 artwork patch is available from the release page.
 
 The v1.0.5 to v1.0.6 BPS fixes Maximum collapse and side-zone capacity.
+
+The v1.0.6 to v1.0.7 BPS fixes card frame/subtype lookups and deck product titles.

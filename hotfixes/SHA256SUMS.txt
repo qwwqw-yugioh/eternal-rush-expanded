@@ -1,3 +1,5 @@
 7a7f05fc32d5c5be5f7fec995f7a60be2e6b0ffa9fbb478873ac81be24a3da10  Expanded-v1.0-card-frame-hotfix.bps
 8ef789713ea81fc1fe48048268391bb4b495dd4ba2acf4f91375bc9c049fda00  Expanded-v1.0.3-to-v1.0.4.bps
 44ef92761b53c199ec09841f93ea7e37b176d1b00dbe83234c29aa5f633d4989  Expanded-v1.0.5-to-v1.0.6.bps
+
+85b8c34e666c92f3071ea37e98ebed495a73ebd666b01bc150435a42be657162  Expanded-v1.0.6-to-v1.0.7.bps
