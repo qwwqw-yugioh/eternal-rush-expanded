@@ -1,5 +1,11 @@
 # Changelog
 
+## Expanded v1.0.8
+
+- Fixed effect-based Special Summons into free side Monster Zones while a Maximum is active.
+- Fixed the activation and resolution checks for cards such as OuTerverSe Burst Oblivion and Monster Reborn.
+- Full fields still reject additional summons; existing saves remain compatible.
+
 ## Expanded v1.0.7
 
 - Corrected monster frame lookups and Spell/Trap subtype icons for higher card IDs, including Gamma the Eternal Magnet Warrior and Dark Fusion.
