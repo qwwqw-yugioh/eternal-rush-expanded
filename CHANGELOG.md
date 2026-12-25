@@ -1,5 +1,10 @@
 # Changelog
 
+## Expanded v1.0.12
+
+- Effects that depend on changing a monster's battle position now check whether the position actually changed. This prevents effects such as Beast Gear Sage Roller Stag and Cyber Basilisk from applying the follow-up effect when the monster is protected.
+- Successful position changes and effects involving multiple targets continue to work.
+
 ## Expanded v1.0.11
 
 - Special Summon restrictions now check the player performing the summon, including monsters revived from the opponent's Graveyard.
