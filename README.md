@@ -17,9 +17,9 @@ Expanded fits within 32 MiB and has been tested on mGBA. It does not require a m
 
 ## Download and play
 
-[Download Expanded v1.0.12 (one-stop BPS)](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.12/Eternal-Rush-Expanded-v1.0.12.bps) and apply it directly to the original **USA** ROM of Yu-Gi-Oh! The Eternal Duelist Soul using a BPS patcher, such as [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). No other patch is required.
+[Download Expanded v1.0.13 (one-stop BPS)](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.13/Eternal-Rush-Expanded-v1.0.13.bps) and apply it directly to the original **USA** ROM of Yu-Gi-Oh! The Eternal Duelist Soul using a BPS patcher, such as [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). No other patch is required.
 
-Alternatively, download the `apply.py` installer from the [v1.0.12 release](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/tag/expanded-v1.0.12), place it next to the BPS and run:
+Alternatively, download the `apply.py` installer from the [v1.0.13 release](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/tag/expanded-v1.0.13), place it next to the BPS and run:
 
 ```sh
 python apply.py "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).gba" "Eternal-Rush-Expanded.gba"
@@ -27,49 +27,53 @@ python apply.py "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).gba" "Eternal-Rush-E
 
 Open the patched ROM in mGBA. Back up your existing save before experimenting.
 
+### Already playing Expanded v1.0.12?
+
+[Download the incremental v1.0.13 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.13/Expanded-v1.0.12-to-v1.0.13.bps) and apply it to your already-patched Expanded v1.0.12 ROM. Fixes activating Set Field Spells, Fusion capacity checks, incorrect monster stats on Spell/Trap cards, missing Requirement text, and the reward pack collection display. Back up your save first.
+
 ### Already playing Expanded v1.0.11?
 
-[Download the incremental v1.0.12 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.12/Expanded-v1.0.11-to-v1.0.12.bps) and apply it to your already-patched Expanded v1.0.11 ROM. Corrects follow-up effects when a monster’s battle position is protected from changing. Back up your save first.
+[Download the incremental v1.0.12 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.12/Expanded-v1.0.11-to-v1.0.12.bps) and apply it to your already-patched Expanded v1.0.11 ROM. Corrects follow-up effects when a monster’s battle position is protected from changing. Then apply v1.0.13. Back up your save first.
 
 ### Already playing Expanded v1.0.10?
 
-[Download the incremental v1.0.11 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.11/Expanded-v1.0.10-to-v1.0.11.bps) and apply it to your already-patched Expanded v1.0.10 ROM. Includes further Maximum, Special Summon, cost selection, and individual card-effect fixes. Then apply v1.0.12. Back up your save first.
+[Download the incremental v1.0.11 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.11/Expanded-v1.0.10-to-v1.0.11.bps) and apply it to your already-patched Expanded v1.0.10 ROM. Includes further Maximum, Special Summon, cost selection, and individual card-effect fixes. Then apply v1.0.12 and v1.0.13. Back up your save first.
 
 ### Already playing Expanded v1.0.9?
 
-[Download the incremental v1.0.10 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.10/Expanded-v1.0.9-to-v1.0.10.bps) and apply it to your already-patched Expanded v1.0.9 ROM. Includes further Fusion, temporary monster control, Boundary-Crossing Blast Gate, Shield & Sword, Sword & Shield, and Transam Buster Linac fixes. Then apply v1.0.11 and v1.0.12. Back up your save first.
+[Download the incremental v1.0.10 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.10/Expanded-v1.0.9-to-v1.0.10.bps) and apply it to your already-patched Expanded v1.0.9 ROM. Includes further Fusion, temporary monster control, Boundary-Crossing Blast Gate, Shield & Sword, Sword & Shield, and Transam Buster Linac fixes. Then apply v1.0.11, v1.0.12 and v1.0.13. Back up your save first.
 
 ### Already playing Expanded v1.0.8?
 
-[Download the incremental v1.0.9 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.9/Expanded-v1.0.8-to-v1.0.9.bps) and apply it to your already-patched Expanded v1.0.8 ROM. Includes accumulated Fusion, Ritual, Maximum, battle and card-effect fixes. Then apply the v1.0.10 and v1.0.11 and v1.0.12 patches above. Back up your save first.
+[Download the incremental v1.0.9 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.9/Expanded-v1.0.8-to-v1.0.9.bps) and apply it to your already-patched Expanded v1.0.8 ROM. Includes accumulated Fusion, Ritual, Maximum, battle and card-effect fixes. Then apply the v1.0.10 and v1.0.11, v1.0.12 and v1.0.13 patches above. Back up your save first.
 
 ### Already playing Expanded v1.0.7?
 
-[Download the incremental v1.0.8 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.8/Expanded-v1.0.7-to-v1.0.8.bps) and apply it to your already-patched Expanded v1.0.7 ROM. Fixes Special Summons into free outer Monster Zones during Maximum Mode. Then apply the v1.0.9 and v1.0.10 patches above, followed by v1.0.11 and v1.0.12. Back up your save first.
+[Download the incremental v1.0.8 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.8/Expanded-v1.0.7-to-v1.0.8.bps) and apply it to your already-patched Expanded v1.0.7 ROM. Fixes Special Summons into free outer Monster Zones during Maximum Mode. Then apply the v1.0.9 and v1.0.10 patches above, followed by v1.0.11, v1.0.12 and v1.0.13. Back up your save first.
 
 ### Already playing Expanded v1.0.6?
 
-[Download the incremental v1.0.7 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.7/Expanded-v1.0.6-to-v1.0.7.bps) and apply it to your already-patched Expanded v1.0.6 ROM. Corrects monster frames, Spell/Trap subtype icons, and deck product titles. Then apply the v1.0.8, v1.0.9 and v1.0.10 patches above, followed by v1.0.11 and v1.0.12. Back up your save first.
+[Download the incremental v1.0.7 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.7/Expanded-v1.0.6-to-v1.0.7.bps) and apply it to your already-patched Expanded v1.0.6 ROM. Corrects monster frames, Spell/Trap subtype icons, and deck product titles. Then apply the v1.0.8, v1.0.9 and v1.0.10 patches above, followed by v1.0.11, v1.0.12 and v1.0.13. Back up your save first.
 
 ### Already playing Expanded v1.0.5?
 
-[Download the incremental v1.0.6 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.6/Expanded-v1.0.5-to-v1.0.6.bps) and apply it to your already-patched Expanded v1.0.5 ROM. Fixes outside-zone monsters disappearing when Tributing a Maximum and another monster, and a related Maximum side-zone capacity issue. Existing saves remain compatible. Then apply the v1.0.7, v1.0.8, v1.0.9 and v1.0.10 patches above, followed by v1.0.11 and v1.0.12.
+[Download the incremental v1.0.6 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.6/Expanded-v1.0.5-to-v1.0.6.bps) and apply it to your already-patched Expanded v1.0.5 ROM. Fixes outside-zone monsters disappearing when Tributing a Maximum and another monster, and a related Maximum side-zone capacity issue. Existing saves remain compatible. Then apply the v1.0.7, v1.0.8, v1.0.9 and v1.0.10 patches above, followed by v1.0.11, v1.0.12 and v1.0.13.
 
 ### Already playing Expanded v1.0.4?
 
-[Download the incremental v1.0.5 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.5/Expanded-v1.0.4-to-v1.0.5.bps) and apply it to your already-patched Expanded v1.0.4 ROM. This replaces generated card faces with full source renders for all 3,299 cards. Then apply the v1.0.6, v1.0.7, v1.0.8, v1.0.9 and v1.0.10 patches above, followed by v1.0.11 and v1.0.12. Back up your save first.
+[Download the incremental v1.0.5 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.5/Expanded-v1.0.4-to-v1.0.5.bps) and apply it to your already-patched Expanded v1.0.4 ROM. This replaces generated card faces with full source renders for all 3,299 cards. Then apply the v1.0.6, v1.0.7, v1.0.8, v1.0.9 and v1.0.10 patches above, followed by v1.0.11, v1.0.12 and v1.0.13. Back up your save first.
 
 ### Already playing Expanded v1.0.3?
 
-[Download the incremental v1.0.4 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.4/Expanded-v1.0.3-to-v1.0.4.bps) and apply it to your already-patched Expanded v1.0.3 ROM. This fixes selecting, viewing, activating and Tributing monsters in the outer zones while a Maximum is present. Your save remains compatible. Then apply the v1.0.5, v1.0.6, v1.0.7, v1.0.8, v1.0.9 and v1.0.10 patches above, followed by v1.0.11 and v1.0.12.
+[Download the incremental v1.0.4 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.4/Expanded-v1.0.3-to-v1.0.4.bps) and apply it to your already-patched Expanded v1.0.3 ROM. This fixes selecting, viewing, activating and Tributing monsters in the outer zones while a Maximum is present. Your save remains compatible. Then apply the v1.0.5, v1.0.6, v1.0.7, v1.0.8, v1.0.9 and v1.0.10 patches above, followed by v1.0.11, v1.0.12 and v1.0.13.
 
 ### Already playing Expanded v1.0.2?
 
-[Download the incremental v1.0.3 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.3/Expanded-v1.0.2-to-v1.0.3.bps) and apply it to your already-patched Expanded v1.0.2 ROM. The update fixes summon and attack artwork, newer card frames, command-menu artwork clipping, Legend limits, the Ritual filter, and OuTerverSe Jumble Recovery. Then apply the v1.0.4 through v1.0.10 patches above, followed by v1.0.11 and v1.0.12.
+[Download the incremental v1.0.3 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.3/Expanded-v1.0.2-to-v1.0.3.bps) and apply it to your already-patched Expanded v1.0.2 ROM. The update fixes summon and attack artwork, newer card frames, command-menu artwork clipping, Legend limits, the Ritual filter, and OuTerverSe Jumble Recovery. Then apply the v1.0.4 through v1.0.10 patches above, followed by v1.0.11, v1.0.12 and v1.0.13.
 
 ### Already playing Expanded v1.0.1?
 
-[Download the incremental v1.0.2 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.2/Expanded-v1.0.1-to-v1.0.2.bps) and apply it **to the already-patched Expanded v1.0.1 ROM**, not the clean USA ROM. Then apply the v1.0.3, v1.0.4, v1.0.5, v1.0.6, v1.0.7, v1.0.8, v1.0.9 and v1.0.10 incremental patches above, followed by v1.0.11 and v1.0.12. Back up your save first.
+[Download the incremental v1.0.2 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.2/Expanded-v1.0.1-to-v1.0.2.bps) and apply it **to the already-patched Expanded v1.0.1 ROM**, not the clean USA ROM. Then apply the v1.0.3, v1.0.4, v1.0.5, v1.0.6, v1.0.7, v1.0.8, v1.0.9 and v1.0.10 incremental patches above, followed by v1.0.11, v1.0.12 and v1.0.13. Back up your save first.
 
 The v1.0.2 update restores the missing full-card artwork with shared frames, adds 24 side products to Get Cards with their printed lists and artwork, and fixes the misplaced cards in older product pools.
 
@@ -77,7 +81,7 @@ The v1.0.2 update restores the missing full-card artwork with shared frames, add
 
 ### Already playing Expanded v1.0?
 
-First apply the [v1.0 to v1.0.1 hotfix](https://raw.githubusercontent.com/qwwqw-yugioh/eternal-rush-expanded/main/hotfixes/Expanded-v1.0-card-frame-hotfix.bps), then the v1.0.1 to v1.0.2 and v1.0.2 to v1.0.3 and v1.0.3 to v1.0.4 and v1.0.4 to v1.0.5 and v1.0.5 to v1.0.6 and v1.0.6 to v1.0.7 and v1.0.7 to v1.0.8 and v1.0.8 to v1.0.9 and v1.0.9 to v1.0.10 incremental patches above, followed by v1.0.11 and v1.0.12. Alternatively patch a clean USA ROM with the one-stop patch.
+First apply the [v1.0 to v1.0.1 hotfix](https://raw.githubusercontent.com/qwwqw-yugioh/eternal-rush-expanded/main/hotfixes/Expanded-v1.0-card-frame-hotfix.bps), then the v1.0.1 to v1.0.2 and v1.0.2 to v1.0.3 and v1.0.3 to v1.0.4 and v1.0.4 to v1.0.5 and v1.0.5 to v1.0.6 and v1.0.6 to v1.0.7 and v1.0.7 to v1.0.8 and v1.0.8 to v1.0.9 and v1.0.9 to v1.0.10 incremental patches above, followed by v1.0.11, v1.0.12 and v1.0.13. Alternatively patch a clean USA ROM with the one-stop patch.
 
 ### Optional all-cards starter save
 
@@ -88,6 +92,9 @@ First apply the [v1.0 to v1.0.1 hotfix](https://raw.githubusercontent.com/qwwqw-
 | File | SHA-256 |
 | --- | --- |
 | Clean USA ROM | `1085ec7471106d1507ca205c29d424ceb46159fa6392ec4fa2c41c6072ae3a98` |
+| v1.0.13 one-stop BPS | `3a0eb2da229be5a91330a794b5ae7c40b0497e9f12f4a39801be19217c2df70f` |
+| v1.0.12 to v1.0.13 BPS | `887f9c390463fdea027874a2427ba022f520392140c83ec20f11f3570c11f6ab` |
+| Patched v1.0.13 ROM | `3b1a960ee07272fd8900cb0a18726806386fc557a34f2a7b9cf355597fedccc0` |
 | v1.0.12 one-stop BPS | `305ef534c59e031ad0403c42d2c4df999678d5ef3ca4b7b12c8ea6f6a0b40825` |
 | v1.0.11 to v1.0.12 BPS | `43a3696b2ce18ea8e66b40df66b64df6f2d5cc3aaea223effbdafa268f3f02ab` |
 | Patched v1.0.12 ROM | `0a8be8b82681c7dbd5ee90d7e89b4247c1123af1a05163636d8fe33157175d40` |
