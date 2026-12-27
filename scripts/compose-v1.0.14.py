@@ -2,7 +2,7 @@
 """Compose the 1.0.13 one-stop BPS and 1.0.14 sparse increment without a ROM."""
 from pathlib import Path
 import argparse,hashlib,struct,zlib
-OLD='85468eba4f746d59079ab885c31b500801ce74afb76dbd9113f27455d2d011f2'
+OLD='3a0eb2da229be5a91330a794b5ae7c40b0497e9f12f4a39801be19217c2df70f'
 INC='5a4be80774f19bf510c85fa03aa2bef3057fc633c80a9e3a89debc4b6fff6e19'
 OUT='85468eba4f746d59079ab885c31b500801ce74afb76dbd9113f27455d2d011f2'
 SHA=lambda b:hashlib.sha256(b).hexdigest()
