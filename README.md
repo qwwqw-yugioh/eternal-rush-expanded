@@ -10,6 +10,7 @@ An expansion of [Eternal Rush](https://github.com/pcorbel/eternal-rush-release) 
 - Updated opponent decks and dueling AI. Custom Opponent mode lets you give the game a deck to play against you.
 - 32 saved deck slots, card search and an expanded collection.
 - New opponents, character art, duel themes and Maximum Summon visuals.
+- Upstream 1.3 integration: updated interface, historical rules, 4000/8000 LP, Fast duel speed, Shop, rival levels, per-deck records, filters, saved-deck duels and upgraded card effects.
 - The full campaign, including the ending and postgame.
 - 75 selectable products in Get Cards once unlocked, including 24 added side products. Full-card source images for all 3,299 cards, stored as 64-color indexed renders.
 
@@ -17,9 +18,9 @@ Expanded fits within 32 MiB and has been tested on mGBA. It does not require a m
 
 ## Download and play
 
-[Download Expanded v1.0.13 (one-stop BPS)](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.13/Eternal-Rush-Expanded-v1.0.13.bps) and apply it directly to the original **USA** ROM of Yu-Gi-Oh! The Eternal Duelist Soul using a BPS patcher, such as [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). No other patch is required.
+[Download Expanded v1.0.14 (one-stop BPS)](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.14/Eternal-Rush-Expanded-v1.0.14.bps) and apply it directly to the original **USA** ROM of Yu-Gi-Oh! The Eternal Duelist Soul using a BPS patcher, such as [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). No other patch is required.
 
-Alternatively, download the `apply.py` installer from the [v1.0.13 release](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/tag/expanded-v1.0.13), place it next to the BPS and run:
+Alternatively, download the `apply.py` installer from the [v1.0.14 release](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/tag/expanded-v1.0.14), place it next to the BPS and run:
 
 ```sh
 python apply.py "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).gba" "Eternal-Rush-Expanded.gba"
@@ -27,9 +28,13 @@ python apply.py "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).gba" "Eternal-Rush-E
 
 Open the patched ROM in mGBA. Back up your existing save before experimenting.
 
+### Already playing Expanded v1.0.13?
+
+[Download the incremental v1.0.14 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.14/Expanded-v1.0.13-to-v1.0.14.bps) and apply it to your already-patched Expanded v1.0.13 ROM. This is the upstream 1.3 integration update; existing saves were verified in mGBA. Back up your save first.
+
 ### Already playing Expanded v1.0.12?
 
-[Download the incremental v1.0.13 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.13/Expanded-v1.0.12-to-v1.0.13.bps) and apply it to your already-patched Expanded v1.0.12 ROM. Fixes activating Set Field Spells, Fusion capacity checks, incorrect monster stats on Spell/Trap cards, missing Requirement text, and the reward pack collection display. Back up your save first.
+[Download the incremental v1.0.13 patch](https://github.com/qwwqw-yugioh/eternal-rush-expanded/releases/download/expanded-v1.0.13/Expanded-v1.0.12-to-v1.0.13.bps) and apply it to your already-patched Expanded v1.0.12 ROM. Fixes activating Set Field Spells, Fusion capacity checks, incorrect monster stats on Spell/Trap cards, missing Requirement text, and the reward pack collection display. Then apply v1.0.14. Back up your save first.
 
 ### Already playing Expanded v1.0.11?
 

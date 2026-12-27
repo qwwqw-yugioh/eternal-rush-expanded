@@ -1,5 +1,15 @@
 # Changelog
 
+## Expanded v1.0.14
+
+- Integrated upstream Eternal Rush 1.3: redesigned interface, Customize, historical rules, duel speed, music, Shop, saved-deck duels, filters and rival records.
+- Integrated 166 upstream card change dispositions; existing Expanded-specific fixes and card pool retained.
+- Added Yuga Goha bonus Custom Opponent variants; maintained existing campaign and decks.
+
+## Expanded v1.0.13
+
+- Set Field Spell activation, full-field Fusion capacity, high-ID card display, missing Requirement text, and collection reward progress fixes.
+
 ## Expanded v1.0.12
 
 - Effects that depend on changing a monster's battle position now check whether the position actually changed. This prevents effects such as Beast Gear Sage Roller Stag and Cyber Basilisk from applying the follow-up effect when the monster is protected.
